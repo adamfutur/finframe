@@ -4,6 +4,16 @@ Financial transaction features, with explicit point-in-time semantics.
 
 FinFrame is an early-stage Python library built on Polars. It converts canonical transaction events into historical features for fraud research, payment analytics and risk modeling. It is not a ledger, a fraud classifier or a replacement for a feature store.
 
+## Install with pip
+
+Until the first PyPI release, install the development version directly from GitHub:
+
+```bash
+python -m pip install "git+https://github.com/adamfutur/finframe.git@feat/finframe-mvp"
+```
+
+After successful PyPI publication, use `python -m pip install finframe` (verify the publisher first).
+
 ## Install from source
 
 ```bash
